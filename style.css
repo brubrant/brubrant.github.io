@@ -123,7 +123,7 @@ a svg { width: 1.1em; height: 1.1em; flex: none; }
   position: absolute;
   z-index: -1;
   bottom: -1px;
-  left: 81%;
+  left: 79.5%;
   width: min(61%, 805px);
   height: auto;
   transform: translateX(-49.2%);
@@ -284,7 +284,7 @@ footer p a { text-decoration: underline; text-underline-offset: 3px; }
 @media (max-width: 1100px) {
   :root { --width: 89%; }
   .hero { padding-block: 64px; min-height: 490px; }
-  .portrait { width: 65%; left: 82%; }
+  .portrait { width: 65%; left: 80.5%; }
   h1 { font-size: 6.65vw; }
   .lead { max-width: 43vw; }
   .button { padding: 13px 21px; min-height: 52px; font-size: .945rem; }
